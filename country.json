@@ -1,0 +1,421 @@
+{
+  "name": "Papua New Guinea",
+  "slug": "papua-new-guinea",
+  "iso2": "PG",
+  "accent": "#CE1126",
+  "capital": "Port Moresby",
+  "officialName": "Independent State of Papua New Guinea",
+  "tagline": "Waigani desks for the Marape government and the provinces",
+  "population": "About 10 million",
+  "departmentsOnline": 6,
+  "languages": [
+    "English",
+    "Tok Pisin",
+    "Hiri Motu"
+  ],
+  "heroVariant": "banner",
+  "valueProps": [
+    "Names Prime Minister James Marape and Governor-General Sir Bob Dadae",
+    "Uses the Waigani departments for health, education, treasury and works",
+    "Routes by province and district, from Port Moresby and Lae to Goroka and Kokopo"
+  ],
+  "priorityServices": [
+    "health",
+    "education",
+    "treasury",
+    "works",
+    "agriculture",
+    "provincial-affairs"
+  ],
+  "nationalFocus": "Provincial and district counters under the Marape National Executive Council.",
+  "geo": {
+    "levels": [
+      "Province",
+      "District",
+      "Local-level government"
+    ],
+    "regions": [
+      {
+        "name": "National Capital District",
+        "districts": [
+          {
+            "name": "Moresby South",
+            "areas": [
+              "Hanuabada",
+              "Koki"
+            ]
+          },
+          {
+            "name": "Moresby North-East",
+            "areas": [
+              "Gordons",
+              "Boroko"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Morobe",
+        "districts": [
+          {
+            "name": "Lae",
+            "areas": [
+              "Lae Urban",
+              "Ahi"
+            ]
+          },
+          {
+            "name": "Bulolo",
+            "areas": [
+              "Bulolo",
+              "Wau"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Eastern Highlands",
+        "districts": [
+          {
+            "name": "Goroka",
+            "areas": [
+              "Goroka Urban",
+              "Mimanalo"
+            ]
+          },
+          {
+            "name": "Kainantu",
+            "areas": [
+              "Kainantu",
+              "Agarabi"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "East New Britain",
+        "districts": [
+          {
+            "name": "Kokopo",
+            "areas": [
+              "Kokopo",
+              "Raluana"
+            ]
+          },
+          {
+            "name": "Rabaul",
+            "areas": [
+              "Rabaul",
+              "Kombiu"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Parliamentary constitutional monarchy. The Prime Minister leads the National Executive Council, and the Governor-General represents the King.",
+  "executive": "King Charles III is head of state. Sir Bob Dadae is Governor-General. James Marape is Prime Minister. Checked 2 December 2026.",
+  "repoDescription": "Papua New Guinea citizen desk for Prime Minister James Marape's National Executive Council, including the Department of Health, the Department of Education, and the Department of Treasury.",
+  "sources": [
+    "https://www.pmnec.gov.pg/",
+    "https://en.wikipedia.org/wiki/James_Marape"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Department of Health",
+      "icon": "HeartPulse",
+      "description": "National Department of Health for provincial hospitals, health centres and the public-health programmes the provinces deliver.",
+      "services": [
+        {
+          "name": "Health-centre card",
+          "description": "Open a card at the health centre for your local-level government."
+        },
+        {
+          "name": "Hospital referral",
+          "description": "Ask the health centre for a referral into the provincial hospital."
+        },
+        {
+          "name": "Immunisation entry",
+          "description": "Ask the centre to record a missing immunisation."
+        }
+      ],
+      "commonIssues": [
+        "Card still held in another district",
+        "Referral has no centre stamp",
+        "Dose given in another province is missing"
+      ],
+      "documentTips": [
+        "Bring a birth record or an identity paper.",
+        "The hospital looks for the stamp and the date."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Open a health-centre card",
+          "steps": [
+            {
+              "title": "Name the local-level government",
+              "body": "Lae and Goroka do not share one card."
+            },
+            {
+              "title": "Keep the stamped slip",
+              "body": "Do not travel on an unsigned note."
+            },
+            {
+              "title": "Bring identity",
+              "body": "A verbal list is not written on without it."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Department of Education",
+      "icon": "GraduationCap",
+      "description": "National Department of Education for schools, examinations and the provincial education offices.",
+      "services": [
+        {
+          "name": "School place",
+          "description": "Ask the provincial education office for a school place."
+        },
+        {
+          "name": "Exam-result check",
+          "description": "Ask how a national exam result is verified."
+        },
+        {
+          "name": "Teacher-posting check",
+          "description": "Confirm a teacher's posting before a school accepts the move."
+        }
+      ],
+      "commonIssues": [
+        "School says the local-level government is outside its zone",
+        "Result name differs from the birth record",
+        "Letter names a school that has closed"
+      ],
+      "documentTips": [
+        "The birth record and the parent's identity paper are required.",
+        "Quote the candidate number and the year."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Ask for a school place",
+          "steps": [
+            {
+              "title": "Start at the province",
+              "body": "A school cannot confirm a place the office has not opened."
+            },
+            {
+              "title": "Quote the candidate number",
+              "body": "A family name alone will not find the student."
+            },
+            {
+              "title": "Ask the provincial office",
+              "body": "A photocopy without the seal is not a posting."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "treasury",
+      "name": "Department of Treasury",
+      "icon": "Receipt",
+      "description": "The Department of Treasury steers revenue and the tax papers businesses and contractors are asked to hold.",
+      "services": [
+        {
+          "name": "Tax-identification request",
+          "description": "Request a tax identifier for a person or a business."
+        },
+        {
+          "name": "Clearance for a contract",
+          "description": "Request the clearance a public body asks for before it pays."
+        },
+        {
+          "name": "Receipt copy",
+          "description": "Ask for a copy of a receipt already paid."
+        }
+      ],
+      "commonIssues": [
+        "Request refused because the identity paper does not match the name",
+        "Clearance older than the body's window",
+        "Copy requested without the month"
+      ],
+      "documentTips": [
+        "The name and the identity paper must agree.",
+        "Quote the tax identifier and the year."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Request a tax identifier",
+          "steps": [
+            {
+              "title": "Match the identity paper",
+              "body": "A trading name is not the taxpayer."
+            },
+            {
+              "title": "Quote the identifier",
+              "body": "A business name can match more than one file."
+            },
+            {
+              "title": "Give the month",
+              "body": "Treasury will not search a whole year on a first name."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "works",
+      "name": "Department of Works and Highways",
+      "icon": "Bus",
+      "description": "National department for national roads and highways, separate from a provincial works office.",
+      "services": [
+        {
+          "name": "National-road project status",
+          "description": "Ask which project covers a national road between two towns."
+        },
+        {
+          "name": "Right-of-way question",
+          "description": "Ask whether a building sits in a national-road reserve."
+        },
+        {
+          "name": "Bridge-limit notice",
+          "description": "Check whether a bridge on a national road has a formal weight limit."
+        }
+      ],
+      "commonIssues": [
+        "Local name does not match the contract",
+        "Answer quotes the wrong section",
+        "Rumour of a closure with no notice"
+      ],
+      "documentTips": [
+        "Give the two towns and the province.",
+        "Describe the allotment if you have a number."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Check a national-road project",
+          "steps": [
+            {
+              "title": "Give both towns",
+              "body": "A village nickname is not the contract."
+            },
+            {
+              "title": "Describe the allotment",
+              "body": "A photo without a place is not enough."
+            },
+            {
+              "title": "Read the written notice",
+              "body": "A second-hand report is not the order."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture",
+      "name": "Department of Agriculture and Livestock",
+      "icon": "Wheat",
+      "description": "National department for agriculture and livestock services delivered with the provinces.",
+      "services": [
+        {
+          "name": "Farmer listing",
+          "description": "List a holding with the district agriculture office."
+        },
+        {
+          "name": "Livestock-movement paper",
+          "description": "Obtain the paper required to move animals between districts."
+        },
+        {
+          "name": "Support-list check",
+          "description": "Ask whether a listed farmer is on the current support roll."
+        }
+      ],
+      "commonIssues": [
+        "Holding described only by a market name",
+        "Paper refused without a vaccination note",
+        "Name missing after a district move"
+      ],
+      "documentTips": [
+        "Name the local-level government and the crop or herd.",
+        "Bring the last note from the district."
+      ],
+      "guidedFlows": [
+        {
+          "title": "List a farm holding",
+          "steps": [
+            {
+              "title": "Name the local-level government",
+              "body": "Market day is not the holding."
+            },
+            {
+              "title": "Carry the note",
+              "body": "A checkpoint asks for the paper."
+            },
+            {
+              "title": "Quote the number",
+              "body": "A new roll is not opened under a different spelling."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "provincial-affairs",
+      "name": "Department of Provincial and Local-Level Government Affairs",
+      "icon": "Landmark",
+      "description": "The department that oversees provinces, districts and local-level governments and the papers that must start there.",
+      "services": [
+        {
+          "name": "Residence letter",
+          "description": "Ask the local-level government for a residence letter other departments accept."
+        },
+        {
+          "name": "Ward-record update",
+          "description": "Update a ward record after a birth or a move."
+        },
+        {
+          "name": "Local complaint",
+          "description": "Report a local-service failure to the district."
+        }
+      ],
+      "commonIssues": [
+        "Letter rejected as too old",
+        "Update refused without a civil paper",
+        "Complaint has no ward"
+      ],
+      "documentTips": [
+        "It should state the local-level government and the date.",
+        "Bring the birth record or the identity paper."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Request a residence letter",
+          "steps": [
+            {
+              "title": "Use the right local-level government",
+              "body": "A letter from a relative's ward is not accepted."
+            },
+            {
+              "title": "Bring the paper",
+              "body": "The ward will not change a book from a verbal claim."
+            },
+            {
+              "title": "Name the ward",
+              "body": "A province name will not dispatch a crew."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
